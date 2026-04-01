@@ -1,0 +1,21 @@
+Categories:
+  - Internet
+
+License: MIT
+
+AuthorName: CROWDio
+
+WebSite: https://github.com/Crowdio-21/Docs
+SourceCode: https://github.com/Crowdio-21/Prod-Mobile
+IssueTracker: https://github.com/Crowdio-21/Prod-Mobile/issues
+
+AutoName: CROWDio
+Summary: Distributed computing platform using idle devices
+Description: |
+  CROWDio is a next-generation distributed computing platform
+  that transforms idle devices into powerful computing nodes.
+
+CurrentVersionCode: 1
+CurrentVersion: "1.0"
+
+

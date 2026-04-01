@@ -1,0 +1,21 @@
+repo_name: CROWDio F-Droid Repo
+repo_description: Official binary repository for CROWDio releases.
+repo_url: https://crowdio-21.github.io/Publish-FDroid/fdroid/repo
+
+# Windows workaround: fdroidserver currently fails to auto-detect apksigner.bat
+sdk_path: C:/Users/DELL/AppData/Local/Android/Sdk
+apksigner: C:/Users/DELL/AppData/Local/Android/Sdk/build-tools/36.0.0/apksigner.bat
+
+java_paths:
+  "21": C:/Program Files/Java/jdk-21
+keytool: C:/Program Files/Java/jdk-21/bin/keytool.exe
+jarsigner: C:/Program Files/Java/jdk-21/bin/jarsigner.exe
+
+keystore: keystore.p12
+keystorepass: changeit
+keypass: changeit
+repo_keyalias: repokey
+keydname: CN=CROWDio, OU=FYP, O=CROWDio, L=NA, ST=NA, C=US
+
+servergitmirrors:
+  - url: https://github.com/Crowdio-21/Publish-FDroid.git
